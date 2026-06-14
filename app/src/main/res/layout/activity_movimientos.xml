@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Movimientos de Inventario"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="20dp" />
+
+        <EditText
+            android:id="@+id/etProductoIdMovimiento"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="ID del producto"
+            android:inputType="number" />
+
+        <EditText
+            android:id="@+id/etCantidadMovimiento"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Cantidad"
+            android:inputType="number"
+            android:layout_marginTop="10dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tipo de movimiento"
+            android:textStyle="bold"
+            android:layout_marginTop="15dp" />
+
+        <Spinner
+            android:id="@+id/spTipoMovimiento"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/etNotasMovimiento"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Notas del movimiento"
+            android:layout_marginTop="10dp" />
+
+        <Button
+            android:id="@+id/btnGuardarMovimiento"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Guardar movimiento"
+            android:layout_marginTop="20dp" />
+
+        <Button
+            android:id="@+id/btnVolverProductos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Volver a productos"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Historial de movimientos"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="25dp"
+            android:layout_marginBottom="10dp" />
+
+        <ListView
+            android:id="@+id/listMovimientos"
+            android:layout_width="match_parent"
+            android:layout_height="400dp" />
+
+    </LinearLayout>
+
+</ScrollView>
